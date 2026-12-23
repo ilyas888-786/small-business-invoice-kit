@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Small Business Invoice Kit — Created by Muhammad Ilyas</title><link rel="stylesheet" href="style.css"></head>
+<body><header><h1>Small Business Invoice Kit</h1><p>Create clean invoices with items, tax and discount, print or save as PDF — free for small businesses worldwide.</p></header><main><div class="card"><div class="grid"><div><label>Your business</label><input id="biz" placeholder="Bright Studio"></div>
+<div><label>Client</label><input id="client" placeholder="Client name"></div>
+<div><label>Invoice no.</label><input id="inv" value="INV-001"></div>
+<div><label>Currency symbol</label><input id="cur" value="$"></div></div>
+<table><tr><th>Description</th><th>Qty</th><th>Price</th><th>Amount</th><th></th></tr><tbody id="rows"></tbody></table>
+<button onclick="addRow()">+ Add item</button>
+<div class="grid"><div><label>Tax %</label><input id="tax" type="number" value="0"></div>
+<div><label>Discount %</label><input id="disc" type="number" value="0"></div></div>
+<div class="item" id="totals"></div><button onclick="window.print()">Print / Save PDF</button>
+<button class="ghost" onclick="saveInv()">Save in browser</button></div></main><footer><p>Created by Muhammad Ilyas · <a href="https://zkshajj.com" target="_blank" rel="noopener">ZKS Hajj</a> · <a href="https://zkshajj.com/portal/" target="_blank" rel="noopener">ZKS ERP portal</a> · <a href="https://wexara.io" target="_blank" rel="noopener">Wexara</a> · <a href="https://leads.wexara.io" target="_blank" rel="noopener">Wexara Leads</a></p></footer><script src="app.js"></script></body></html>
