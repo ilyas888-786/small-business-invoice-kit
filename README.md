@@ -2,13 +2,14 @@
 
 Create clean invoices with items, tax and discount, print or save as PDF — free for small businesses worldwide.
 
-> Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+> **Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
 
 ## Features
 
 - Add unlimited line items
 - Automatic subtotal, tax, discount and grand total
 - Print / save as PDF, data saved in your browser
+- Payment terms calculator — due date from issue date plus optional late-fee estimate
 - No server, no sign-up, no installation — open `index.html` and it works, even offline.
 - Mobile friendly. Your data stays in your own browser.
 
@@ -34,4 +35,4 @@ MIT — free to use, copy and modify. See [LICENSE](LICENSE).
 
 ---
 
-Created by **Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
+**Created by Muhammad Ilyas** · [ZKS Hajj](https://zkshajj.com) · [ZKS ERP portal](https://zkshajj.com/portal/) · [Wexara](https://wexara.io) · [Wexara Leads](https://leads.wexara.io)
